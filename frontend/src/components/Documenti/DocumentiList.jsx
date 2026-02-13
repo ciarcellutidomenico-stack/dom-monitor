@@ -12,6 +12,7 @@ const TIPI_DOCUMENTO = [
   { value: 'PREVENTIVO', label: 'Preventivo', icon: FileSpreadsheet },
   { value: 'CONTRATTO', label: 'Contratto', icon: File },
   { value: 'SAL', label: 'SAL/Rendicontazione', icon: FileText },
+  { value: 'PRESENTAZIONE', label: 'Presentazione', icon: FileText },
   { value: 'ALTRO', label: 'Altro', icon: File },
 ]
 

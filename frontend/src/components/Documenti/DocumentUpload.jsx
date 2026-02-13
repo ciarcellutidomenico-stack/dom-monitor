@@ -9,6 +9,7 @@ const TIPI_DOCUMENTO = [
   { value: 'PREVENTIVO', label: 'Preventivo' },
   { value: 'CONTRATTO', label: 'Contratto' },
   { value: 'SAL', label: 'SAL/Rendicontazione' },
+  { value: 'PRESENTAZIONE', label: 'Presentazione' },
   { value: 'ALTRO', label: 'Altro' },
 ]
 
@@ -139,7 +140,7 @@ export default function DocumentUpload({ onClose }) {
               Seleziona File
             </button>
             <p className="text-xs text-slate-400 mt-3">
-              PDF, DOC, DOCX, XLS, XLSX, XLSM, XLSB, JPG, PNG - Max 50MB
+              PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, JPG, PNG - Max 50MB
             </p>
           </>
         )}
@@ -148,7 +149,7 @@ export default function DocumentUpload({ onClose }) {
           type="file"
           onChange={handleFileSelect}
           className="hidden"
-          accept=".pdf,.doc,.docx,.xls,.xlsx,.xlsm,.xlsb,.jpg,.jpeg,.png,.txt"
+          accept=".pdf,.doc,.docx,.xls,.xlsx,.xlsm,.xlsb,.ppt,.pptx,.jpg,.jpeg,.png,.txt"
         />
       </div>
 

@@ -45,13 +45,15 @@ const upload = multer({
       'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
       'application/vnd.ms-excel.sheet.macroEnabled.12', // .xlsm
       'application/vnd.ms-excel.sheet.binary.macroEnabled.12', // .xlsb
+      'application/vnd.ms-powerpoint',
+      'application/vnd.openxmlformats-officedocument.presentationml.presentation',
       'image/jpeg',
       'image/png',
       'text/plain'
     ];
-    
+
     // Estensioni permesse come fallback (per quando il MIME type non è riconosciuto)
-    const allowedExtensions = ['.pdf', '.doc', '.docx', '.xls', '.xlsx', '.xlsm', '.xlsb', '.jpg', '.jpeg', '.png', '.txt'];
+    const allowedExtensions = ['.pdf', '.doc', '.docx', '.xls', '.xlsx', '.xlsm', '.xlsb', '.ppt', '.pptx', '.jpg', '.jpeg', '.png', '.txt'];
     const fileExt = path.extname(file.originalname).toLowerCase();
     
     // Accetta se MIME type è valido O se estensione è valida

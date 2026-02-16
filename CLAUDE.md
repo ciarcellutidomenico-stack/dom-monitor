@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Dom Monitor è una dashboard React+Express+SQLite per gestione progetti di finanza agevolata, con integrazione AI (Dom Analyst).
+Dom Monitor e' un pannello di gestione progetti di finanza agevolata (React+Express+SQLite) con integrazione AI (Dom Analyst).
 
 ## Tech Stack
 

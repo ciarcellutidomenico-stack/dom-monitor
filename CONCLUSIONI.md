@@ -1,4 +1,4 @@
-# Dom Monitor - Dashboard Progetti
+# Dom Monitor — Gestione Progetti
 
 ## Stato
 Funzionante standalone. Backend Express (porta 3001) + Frontend React/Vite (porta 5173).
@@ -66,7 +66,7 @@ ciarcellutidomenico-stack/dom-monitor
 ## Ultimo stato operativo
 - **Data:** 2026-02-11
 - **Cosa stavamo facendo:** Pulizia dati falsi, integrazione Gmail API, aggiornamento progetti reali
-- **Dove siamo rimasti:** Dashboard funzionante con 4 progetti reali, 9 todo verificati, Gmail API attiva
+- **Dove siamo rimasti:** Dom Monitor funzionante con 4 progetti reali, 9 todo verificati, Gmail API attiva
 - **Prossima azione:** Valutare integrazione piu' stretta con Digital Dom; aggiungere endpoint documenti upload al root endpoint list
 
 ---

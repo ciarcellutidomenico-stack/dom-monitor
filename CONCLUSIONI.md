@@ -36,10 +36,8 @@ POST      /api/chat         — chat AI
 - `backend/src/utils/calculations.js` — calcoli agevolazioni
 - `avvia.ps1` — avvio backend + frontend
 
-## Path ATTENZIONE
-Il server gira da `C:\Users\Utente\dom-monitor\`, NON da `C:\Dom\projects\dom-monitor\`.
-Sono due copie. Le modifiche al codice vanno fatte su `C:\Users\Utente\dom-monitor\`.
-Il DB attivo e' `C:\Users\Utente\dom-monitor\backend\dom_monitor.db`.
+## Path
+Progetto in `C:\Dom\projects\dom-monitor\`. DB attivo: `C:\Dom\projects\dom-monitor\backend\dom_monitor.db`.
 
 ## Avvio
 ```powershell
